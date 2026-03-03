@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+}
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(135deg, #210020 10%, #000000 90%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px; 
+}
+
+
+/* 2. THE HEADER (Fixed at top) */
+.main-header {
+    background-color: #000;
+    border-bottom: 1px solid #222;
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.header-inner {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-btn{
+    padding: 30px;
+    font-weight: 100;
+    border-radius: 30%;
+}
+
+/* 3. THE POPUP MENU */
+.nav-trigger {
+    position: relative; 
+}
+
+.menu-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.popup-box {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%) translateY(10px);
+    width: 250px;
+    background-color: #0a0a0a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 10px 0;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 1100;
+}
+
+.nav-trigger:hover .popup-box {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%);
+}
+
+.nav-links { list-style: none; }
+.nav-links li a {
+    display: block;
+    padding: 12px 20px;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.nav-links li a:hover {
+    background-color: #1a1a1a;
+    color: #ff00f7;   
+}
